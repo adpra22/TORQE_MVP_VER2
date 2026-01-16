@@ -1,0 +1,70 @@
+# Dependencies
+node_modules
+**/node_modules
+
+# Build output
+dist
+build
+.next
+
+# Git
+.git
+.gitignore
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files at root level (don't include sensitive data)
+# Note: client/.env is NOT excluded as it may be needed for Vite build
+/.env
+/.env.local
+/.env.development
+/.env.production
+/.env*.local
+
+# Test files
+coverage
+.nyc_output
+__tests__
+*.test.js
+*.test.ts
+*.spec.js
+*.spec.ts
+
+# Docker files (prevent recursive builds)
+Dockerfile*
+docker-compose*
+.dockerignore
+
+# Documentation (not needed in image)
+*.md
+docs
+*.docx
+*.txt
+
+# Server folder (we're only building frontend for demo mode)
+server
+# Note: client folder is NOT excluded - it contains our source code
+
+# Misc
+.editorconfig
+.prettierrc
+.eslintrc*
+tsconfig.tsbuildinfo
+
+# Database
+db
+*.sql

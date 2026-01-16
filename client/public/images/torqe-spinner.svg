@@ -1,0 +1,14 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes pulse1 { 0%, 100% { opacity: 0.95; } 50% { opacity: 0.5; } }
+    @keyframes pulse2 { 0%, 100% { opacity: 0.6; } 50% { opacity: 0.3; } }
+    @keyframes pulse3 { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.15; } }
+    .layer1 { animation: pulse1 1.5s ease-in-out infinite; }
+    .layer2 { animation: pulse2 1.5s ease-in-out infinite 0.2s; }
+    .layer3 { animation: pulse3 1.5s ease-in-out infinite 0.4s; }
+  </style>
+  <rect width="48" height="48" rx="12" fill="#ea580c"/>
+  <path class="layer1" d="M24 8L38 13V15L24 20L10 15V13L24 8Z" fill="white"/>
+  <path class="layer2" d="M24 20L38 15V21L24 26L10 21V15L24 20Z" fill="white"/>
+  <path class="layer3" d="M24 26L38 21V27C38 31 34 36 24 40C14 36 10 31 10 27V21L24 26Z" fill="white"/>
+</svg>
